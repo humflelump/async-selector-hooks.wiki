@@ -23,6 +23,7 @@ export const SearchComponent = () => {
       return results;
     },
     throttle: f => debounce(f, 300),
+    defaultValue: [],
   }, [searchText])
 
   return <div>
